@@ -1,0 +1,2 @@
+/* Keep the full enlarged figure reachable from its left edge on mobile and desktop. */
+.figure-dialog-content:has(>.zoom-expanded){justify-content:flex-start;align-items:flex-start}

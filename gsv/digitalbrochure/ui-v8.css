@@ -1,0 +1,55 @@
+/* Shared readable type scale for the entire technical manual. */
+:root{--manual-body:16px;--manual-small:14px;--manual-h1:clamp(36px,4.1vw,56px);--manual-h2:32px;--manual-h3:24px;--manual-h4:20px}
+.brochure{font-size:var(--manual-body)}
+.knowledge-hero h1{font-size:var(--manual-h1);line-height:1.2;letter-spacing:-1.9px}
+.knowledge-hero .hero-description,.knowledge-hero>div>p:not(.eyebrow):not(.draft-label){font-size:var(--manual-body);line-height:1.8}
+.knowledge-content h2,.knowledge-heading h2{font-size:var(--manual-h2);line-height:1.3;letter-spacing:-.9px}
+.knowledge-content .topic-heading,.knowledge-content .tool-panel>h3,.knowledge-content .lookup-panel>h3{font-size:var(--manual-h3);line-height:1.4;letter-spacing:-.45px}
+.knowledge-content h4{font-size:var(--manual-h4);line-height:1.45;letter-spacing:-.25px}
+.knowledge-content .company-story h4,.knowledge-content .method-story>h4{font-size:24px}
+.knowledge-content .product-family-grid h4{font-size:16px}
+.knowledge-content .network-region article h4{font-size:15px;letter-spacing:0}
+.knowledge-content .jis-explanation h4,.knowledge-content .test-methods h4,.knowledge-content .web-steps h4{font-size:18px}
+.knowledge-content p{font-size:var(--manual-body);line-height:1.8}
+.knowledge-content .text-lead{font-size:var(--manual-body)}
+.knowledge-content .web-prose p,.knowledge-content .component-copy p,.knowledge-content .fault-details p,.knowledge-content .fault-symptom p,.knowledge-content .tool-steps p{font-size:var(--manual-body);line-height:1.8}
+.knowledge-content .procedure li,.knowledge-content .symptom-grid li,.knowledge-content .care-principles li{font-size:var(--manual-body);line-height:1.8}
+.knowledge-content .web-kicker,.knowledge-content .subtopic-label{font-size:11px;letter-spacing:1px}
+.knowledge-content .brand-qr p,.knowledge-content .network-context,.knowledge-content .diagram-caption,.knowledge-content .chart-caption,.knowledge-content .source-note,.knowledge-content .conditions,.knowledge-content .lookup-access p,.knowledge-content .example-result p,.knowledge-content .tester-device>p{font-size:var(--manual-small)!important;line-height:1.65}
+.knowledge-content .rest-metric p,.knowledge-content .quick-charge-copy p,.knowledge-content .full-charge span:not(.web-kicker),.knowledge-content .charging-ranges p,.knowledge-content .eye-statuses p{font-size:var(--manual-body);line-height:1.75}
+.knowledge-content .component-tabs button,.knowledge-content .tool-selector button,.knowledge-content .lookup-tabs button{font-size:14px;line-height:1.5}
+.knowledge-content .tech-table{font-size:14px}.knowledge-content .tech-table td,.knowledge-content .tech-table:has(thead) tbody tr:first-child td{font-size:14px;line-height:1.65}
+.knowledge-content .tech-table th,.knowledge-content .tech-table:has(thead) th{font-size:13px}
+.knowledge-content .charge-setup .tech-table td{font-size:13px}
+.knowledge-content .fault-card>header h3,.knowledge-content .charge-card h3{font-size:22px;line-height:1.4}
+.knowledge-content .website-faq summary{font-size:17px;line-height:1.65;padding:23px 0;align-items:center;gap:24px}
+.knowledge-content .website-faq p{font-size:var(--manual-body);line-height:1.85;max-width:1000px;padding-right:40px}
+.knowledge-content .website-faq summary>span{font-size:24px;flex-shrink:0}
+/* Equal frames, while source image proportions remain intact. */
+#component-panel-7 .component-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+#component-panel-7 .component-copy{max-width:1000px}
+#component-panel-7 .component-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;width:100%;max-width:none;align-items:stretch}
+#component-panel-7 .component-photos .web-figure{width:100%;height:300px;min-width:0;margin:0;padding:24px;display:grid;place-items:center;overflow:hidden}
+#component-panel-7 .component-photos img{display:block;width:100%;height:100%;max-width:100%;max-height:250px;object-fit:contain}
+/* Pagination with native disabled states and vector arrows. */
+.faq-item[hidden]{display:none!important}
+.faq-pagination{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:26px}
+.knowledge-content .faq-pagination>p{font-size:14px;color:#607a94;margin:0;line-height:1.5}
+.faq-page-controls{display:flex;gap:18px;align-items:center}
+.faq-page-controls>span{font-size:14px;color:#486884;min-width:42px;text-align:center;font-variant-numeric:tabular-nums}
+.faq-page-controls button{display:flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:10px 17px;border:1px solid #bfd2e6;background:#ffffffb8;border-radius:12px;color:var(--blue);font-size:14px;transition:background .15s,border-color .15s}
+.faq-page-controls button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.faq-page-controls button:hover:not(:disabled){background:#fff;border-color:#729bc7}
+.faq-page-controls button:disabled{opacity:.35;cursor:default}
+@media(max-width:800px){
+:root{--manual-body:15px;--manual-small:13px;--manual-h1:38px;--manual-h2:28px;--manual-h3:22px;--manual-h4:19px}
+.knowledge-hero h1{letter-spacing:-1.3px}.knowledge-content .company-story h4,.knowledge-content .method-story>h4{font-size:23px}
+.knowledge-content .product-family-grid h4{font-size:15px}.knowledge-content .network-region article h4{font-size:14px}
+.knowledge-content .component-tabs button,.knowledge-content .tool-selector button,.knowledge-content .lookup-tabs button{font-size:13px}
+.knowledge-content .tech-table td,.knowledge-content .tech-table:has(thead) tbody tr:first-child td{font-size:13px}
+.knowledge-content .website-faq summary{font-size:16px;padding:21px 0;gap:18px}.knowledge-content .website-faq p{padding-right:0}
+#component-panel-7 .component-photos{gap:16px}#component-panel-7 .component-photos .web-figure{height:270px;padding:18px}#component-panel-7 .component-photos img{max-height:230px}
+.faq-pagination{gap:15px;flex-wrap:wrap}.faq-page-controls{gap:12px}.faq-page-controls button{min-width:46px;padding:11px 13px}.faq-pagination>p{font-size:13px!important}
+}
+@media(max-width:480px){#component-panel-7 .component-photos{grid-template-columns:1fr}#component-panel-7 .component-photos .web-figure{height:270px}.faq-pagination{align-items:flex-start;gap:18px}.faq-page-controls{width:100%;justify-content:space-between}.faq-page-controls button{min-width:105px}.faq-page-controls>span{font-size:13px}}
+@media print{.faq-pagination{display:none!important}.website-faq .faq-item[hidden]{display:block!important}.website-faq details>p{display:block!important}.knowledge-content p{font-size:10pt}.knowledge-content h2,.knowledge-heading h2{font-size:20pt}.knowledge-content .topic-heading{font-size:16pt}.knowledge-hero h1{font-size:28pt}#component-panel-7 .component-photos{grid-template-columns:1fr 1fr}}
