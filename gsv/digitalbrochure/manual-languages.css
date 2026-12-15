@@ -1,0 +1,24 @@
+.language>summary{display:flex;align-items:center;gap:5px;width:auto!important;min-width:40px}
+.manual-language-code{font-size:12px;font-weight:650;line-height:1;letter-spacing:0}
+.language .manual-language-menu{min-width:150px;padding:8px;border:1px solid #d5e2ef;border-radius:12px;background:#fff;box-shadow:0 10px 32px #17375320}
+.language .manual-language-menu a{display:block;white-space:nowrap;padding:11px 14px;border-radius:8px;font-size:14px;line-height:1.5;text-decoration:none;color:#274864}
+.language .manual-language-menu a[aria-current=page]{background:#eaf3ff;color:#0757ad;font-weight:650}
+.language .manual-language-menu a:focus-visible{outline:2px solid #0757ad;outline-offset:1px}
+html[lang=ja] body{font-family:'Jakarta','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,'Noto Sans JP',sans-serif;line-break:strict;word-break:normal;overflow-wrap:anywhere}
+html[lang=ja] .knowledge-body p,html[lang=ja] .knowledge-body li{line-height:1.9!important}
+html[lang=ja] .knowledge-hero h1{letter-spacing:-.02em!important;line-height:1.4!important}
+html[lang=ja] .knowledge-heading h2,html[lang=ja] .knowledge-body h3,html[lang=ja] .knowledge-body h4{letter-spacing:0!important;line-height:1.55!important}
+html[lang=en] .knowledge-body,html[lang=ja] .knowledge-body{overflow-wrap:break-word}
+html[lang=en] .knowledge-content .web-kicker,html[lang=ja] .knowledge-content .web-kicker{letter-spacing:.035em!important}
+html[lang=en] .status-label,html[lang=ja] .status-label{letter-spacing:.015em!important}
+html[lang=en] .knowledge-content .eye-statuses .status-label,html[lang=ja] .knowledge-content .eye-statuses .status-label{font-size:13px!important}
+html[lang=en] .method-chart svg text,html[lang=ja] .method-chart svg text{letter-spacing:0}
+html[lang=ja] svg text{font-family:'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif}
+@media(max-width:800px){.manual-language-code{font-size:11px}.header-actions{gap:10px}html[lang=ja] .knowledge-hero h1{font-size:2rem!important}html[lang=en] .knowledge-hero h1{font-size:2.1rem!important}}
+@media print{.language{display:none!important}}
+.language>summary>svg{transform:none!important;flex:0 0 24px;width:24px;height:24px}
+.manual-article .knowledge-content .energy-directions{grid-template-columns:minmax(0,1fr)!important}
+.manual-article .knowledge-content .energy-directions>div{min-width:0;gap:14px;justify-content:space-between}
+.manual-article .knowledge-content .energy-directions>div>b{min-width:0;white-space:normal;font-size:16px;line-height:1.5;flex:1 1 0;max-width:40%;overflow-wrap:break-word}
+.manual-article .knowledge-content .energy-directions svg{width:48px;flex:0 0 48px}
+@media(max-width:800px){.manual-article .knowledge-content .energy-directions>div>b{font-size:14px}.manual-article .knowledge-content .energy-directions>div{gap:10px}}
