@@ -47,3 +47,59 @@
  .manual-article .knowledge-content .plate-comparison-table td{padding:12px 10px!important;font-size:14px;line-height:1.6;overflow-wrap:normal}
  .manual-article .knowledge-content .plate-comparison-table th:first-child{width:30%!important}
 }
+
+/* v18: one reading flow for every illustration-and-explanation unit. */
+.manual-article .knowledge-content .manual-flow,
+.manual-article .knowledge-content .discharge-story,
+.manual-article .knowledge-content .rate-comparison,
+.manual-article .knowledge-content .discharge-equations,
+.manual-article .knowledge-content .charge-timing,
+.manual-article .knowledge-content .charging-methods>article,
+.manual-article .knowledge-content .charger-evidence,
+.manual-article .knowledge-content .charge-setup,
+.manual-article .knowledge-content .water-level-layout,
+.manual-article .knowledge-content .tester-intro,
+.manual-article .knowledge-content .fault-overview,
+.manual-article .knowledge-content .fault-details,
+.manual-article .knowledge-content .electrolyte-grid,
+.manual-article .knowledge-content .tool-layout,
+.manual-article .knowledge-content .network-overview,
+.manual-article .knowledge-content .model-code-layout,
+.manual-article .knowledge-content .power-contexts,
+.manual-article .knowledge-content .reaction-explanations,
+.manual-article .knowledge-content .life-tests,
+.manual-article .knowledge-content .full-charge,
+.manual-article .knowledge-content .warranty-recharge,
+.manual-article .knowledge-content .retest-guide,
+.manual-article .knowledge-content .lookup-guide,
+.manual-article .knowledge-content .recharge-trigger{display:flex;flex-direction:column;align-items:stretch;gap:24px;grid-template-columns:minmax(0,1fr)!important}
+.manual-article .knowledge-content .manual-flow>*{min-width:0;max-width:100%;width:100%;grid-column:auto!important;grid-row:auto!important;margin-left:0;margin-right:0;box-sizing:border-box}
+.manual-article .knowledge-content .manual-flow>:first-child{margin-top:0}
+.manual-article .knowledge-content .manual-flow>:last-child{margin-bottom:0}
+.manual-article .knowledge-content .charging-methods>article{padding:28px;gap:28px}
+.manual-article .knowledge-content .charging-methods .method-chart{padding:20px;border:1px solid #d7e4f1;border-radius:18px;background:#f7fbff;min-width:0}
+.manual-article .knowledge-content .method-chart svg,
+.manual-article .knowledge-content .discharge-graph svg,
+.manual-article .knowledge-content .water-level-diagram svg{display:block;width:100%;height:auto;min-width:0;max-width:100%}
+.manual-article .knowledge-content .charger-evidence>.article-carousel{margin:0}
+.manual-article .knowledge-content .fault-photo{width:100%;min-width:0}
+.manual-article .knowledge-content .fault-photo figure{max-width:100%;margin:0}
+.manual-article .knowledge-content .fault-photo img{display:block;width:100%;height:auto;max-height:460px;object-fit:contain}
+.manual-article .knowledge-content .tester-photo img{width:100%;height:auto;max-height:460px;object-fit:contain}
+.manual-article .knowledge-content .fault-symptom{padding:24px;background:#edf4fc;border:1px solid #dae6f2;border-radius:16px}
+.manual-article .knowledge-content .fault-symptom p{margin-bottom:0}
+.manual-article .knowledge-content .fault-details{margin-top:24px}
+.manual-article .knowledge-content .test-methods{display:grid;grid-template-columns:minmax(0,1fr)!important;gap:16px}
+.manual-article .knowledge-content .full-charge>header{padding-bottom:16px;border-bottom:1px solid #d5e2ef}
+.manual-article .knowledge-content .lookup-example,.manual-article .knowledge-content .tester-device{justify-self:auto;width:100%;max-width:100%}
+@media(max-width:800px){
+ .manual-article .knowledge-content .manual-flow{gap:20px}
+ .manual-article .knowledge-content .charging-methods>article{padding:18px;gap:22px}
+ .manual-article .knowledge-content .charging-methods .method-chart{padding:12px}
+ .manual-article .knowledge-content .fault-symptom{padding:20px}
+}
+.manual-article .knowledge-content .warranty-process,
+.manual-article .knowledge-content .warranty-eligibility{display:flex;flex-direction:column;align-items:stretch;gap:24px;grid-template-columns:minmax(0,1fr)!important}
+.manual-article .knowledge-content .warranty-process>*,
+.manual-article .knowledge-content .warranty-eligibility>*{width:100%;min-width:0;max-width:100%;grid-column:auto;grid-row:auto}
+.manual-article .knowledge-content .method-chart svg{max-height:380px;margin:0 auto}
