@@ -1,0 +1,49 @@
+
+/* v19: shared type scale and readable diagnostic states. */
+.manual-article{--manual-h1:3rem;--manual-h2:1.875rem;--manual-h3:1.5rem;--manual-h4:1.25rem;--manual-h5:1.0625rem;--manual-copy:1.0625rem;--manual-label:.875rem}
+.manual-article .knowledge-hero h1{font-size:var(--manual-h1)!important;line-height:1.18!important;letter-spacing:-.04em!important;font-weight:650!important}
+.manual-article .knowledge-content .knowledge-heading h2,
+.manual-article .knowledge-content .knowledge-body h2{font-size:var(--manual-h2)!important;line-height:1.3!important;letter-spacing:-.03em!important;font-weight:650!important}
+.manual-article .knowledge-content .knowledge-body h3,
+.manual-article .knowledge-content .mcb-topic>.topic-heading{font-size:var(--manual-h3)!important;line-height:1.4!important;letter-spacing:-.025em!important;font-weight:650!important}
+.manual-article .knowledge-content .knowledge-body h4{font-size:var(--manual-h4)!important;line-height:1.45!important;letter-spacing:-.015em!important;font-weight:650!important}
+.manual-article .knowledge-content .knowledge-body h5{font-size:var(--manual-h5)!important;line-height:1.5!important;letter-spacing:0!important;font-weight:650!important}
+.manual-article .knowledge-content .knowledge-body p,
+.manual-article .knowledge-content .knowledge-body li{font-size:var(--manual-copy)!important;line-height:1.75!important}
+.manual-article .knowledge-content .web-kicker,
+.manual-article .knowledge-content .status-label{font-size:var(--manual-label)!important;line-height:1.55!important;font-weight:650!important;letter-spacing:.055em!important;color:#3f6485}
+.manual-article .knowledge-content .web-kicker{margin-bottom:12px}
+.manual-article .knowledge-content .topic-heading{display:flex;align-items:baseline!important;gap:12px!important}
+.manual-article .knowledge-content .topic-heading>span{flex:0 0 auto!important;min-width:0!important;width:auto!important;font-size:var(--manual-label)!important;line-height:1.5!important;letter-spacing:0!important;font-weight:650!important;white-space:nowrap;margin:0;color:#0757ad}
+.manual-article .knowledge-content .eye-statuses{display:grid;grid-template-columns:minmax(0,1fr)!important;gap:14px;margin:24px 0 36px}
+.manual-article .knowledge-content .eye-statuses>article{display:block!important;position:relative;padding:24px!important;border:1px solid #d5e2ef;border-radius:18px;background:#fff;box-shadow:0 4px 18px #163f6810;min-width:0}
+.manual-article .knowledge-content .eye-statuses .battery-eye{display:grid;width:36px;height:36px;margin:0 0 16px!important;border:1px solid #d3e0eb;border-radius:50%;background:linear-gradient(145deg,#f8fbff,#e2ebf3);box-shadow:inset 0 1px 2px #fff,0 2px 5px #23486712}
+.manual-article .knowledge-content .eye-statuses .battery-eye>span{display:block;width:20px;height:20px;border:0;border-radius:50%;box-shadow:inset 0 1px 3px #ffffff75,0 0 0 2px #fff}
+.manual-article .knowledge-content .eye-statuses .battery-eye.good>span{background:linear-gradient(120deg,#159875,#1875bc)}
+.manual-article .knowledge-content .eye-statuses .battery-eye.recharge>span{background:#fff;box-shadow:inset 0 0 0 1px #b8c7d5,0 0 0 2px #fff}
+.manual-article .knowledge-content .eye-statuses .battery-eye.replace>span{background:#c8434b}
+.manual-article .knowledge-content .eye-statuses .status-label{position:absolute;top:30px;left:76px;right:20px;display:block;color:#4c647c}
+.manual-article .knowledge-content .eye-statuses h4{margin:0 0 6px!important;color:#153753}
+.manual-article .knowledge-content .eye-statuses p{margin:0!important;color:#526b82}
+.manual-article .knowledge-content .retest-guide{gap:16px}
+.manual-article .knowledge-content .retest-results{padding:24px;border:1px solid #d5e2ef;border-radius:18px;background:#fff}
+.manual-article .knowledge-content .retest-results>.web-kicker{margin-bottom:20px;color:#3f6485}
+.manual-article .knowledge-content .retest-results>div{display:flex;align-items:center;gap:16px;padding:18px 20px;margin:0 0 12px;border:1px solid #cce5dc;border-radius:12px;background:#f1faf6}
+.manual-article .knowledge-content .retest-results>div:has(.meter-bad){background:#fff7ef;border-color:#eed9c6}
+.manual-article .knowledge-content .retest-results>div>span{width:24px;height:24px;flex:0 0 24px;border-radius:50%;box-shadow:inset 0 0 0 3px #ffffffc9,0 0 0 1px #d1dedf}
+.manual-article .knowledge-content .meter-good{background:#16876d}
+.manual-article .knowledge-content .meter-bad{background:linear-gradient(90deg,#e2b43c 0 50%,#c8444d 50% 100%)}
+.manual-article .knowledge-content .retest-results p{margin:0!important;color:#23435f}
+.manual-article .knowledge-content .retest-results b{display:block;margin-bottom:3px;font-size:var(--manual-label)!important;line-height:1.5!important;font-weight:650;color:#365b73;letter-spacing:.04em}
+.manual-article .knowledge-content .retest-results .text-action{display:inline-flex;margin-top:8px;font-size:var(--manual-label);line-height:1.6;text-decoration:underline;text-underline-offset:4px}
+.manual-article .knowledge-content .retest-guide>.rest-metric{padding:22px 24px;border:1px solid #d5e2ef;border-radius:18px;background:#f5f9fd}
+.manual-article .knowledge-content .retest-guide>.rest-metric>strong{font-size:2rem!important;line-height:1.25!important;font-weight:650;letter-spacing:-.02em;color:#1558ae}
+.manual-article .knowledge-content .retest-guide>.rest-metric small{font-size:1.0625rem;letter-spacing:0}
+.manual-article .knowledge-content .retest-guide>.rest-metric p{margin:10px 0 0!important}
+@media(max-width:800px){
+ .manual-article{--manual-h1:2.25rem;--manual-h2:1.625rem;--manual-h3:1.375rem;--manual-h4:1.1875rem;--manual-h5:1.0625rem;--manual-copy:1rem;--manual-label:.875rem}
+ .manual-article .knowledge-content .eye-statuses>article,.manual-article .knowledge-content .retest-results,.manual-article .knowledge-content .retest-guide>.rest-metric{padding:20px!important}
+ .manual-article .knowledge-content .eye-statuses .status-label{top:26px;left:70px;right:16px;font-size:var(--manual-label)!important;letter-spacing:.025em!important}
+ .manual-article .knowledge-content .retest-results>div{padding:16px;gap:12px}
+ .manual-article .knowledge-content .topic-heading{gap:10px!important}
+}
